@@ -1,34 +1,40 @@
-# KYC / AML / Financial Crime Risk Analytics — Technical Portfolio
+# Financial Crime & Risk Analytics Portfolio
 
-Prepared for Sayanti Acharjee using the professional experience and skills represented in the supplied CVs.
+**Sayanti Acharjee | AML | KYC | EDD | Risk Analytics**
 
-## What's included
-- `data/synthetic_customers.csv` — 2,500 synthetic customer records.
-- `data/synthetic_transactions.csv` — 30,000 synthetic transaction records.
-- `sql/aml_kyc_analysis.sql` — PostgreSQL examples: customer risk segmentation, rolling transaction monitoring, outlier screening, KYC ageing and data quality checks.
-- `notebooks/AML_Risk_Modelling_Lab.ipynb` — exploratory analysis, logistic regression, random forest and Isolation Forest.
-- `notebooks/run_aml_models.py` — script version of the modelling workflow.
-- `powerbi/PowerBI_KYC_AML_Dashboard_Blueprint.md` — star schema, dashboard page design, DAX measures, metric definitions and security controls.
-- `case_studies/Synthetic_EDD_Case_Study.md` — structured EDD review simulation.
-- `case_studies/Synthetic_Transaction_Monitoring_Case_Study.md` — transaction alert review simulation.
+## About
 
-## Quick start
-1. Install Python 3.10+.
-2. Install packages: `pip install pandas numpy matplotlib scikit-learn jupyter`.
-3. Open `notebooks/AML_Risk_Modelling_Lab.ipynb` in Jupyter, or run `python notebooks/run_aml_models.py` from the repository root.
-4. Load the two CSV files into PostgreSQL and execute sections of `sql/aml_kyc_analysis.sql`.
-5. Build the Power BI report using the blueprint and DAX measures.
+Welcome to my Financial Crime and Risk Analytics portfolio.
 
-## Suggested GitHub repository name
-`financial-crime-risk-analytics-portfolio`
+This repository showcases practical projects combining financial crime compliance knowledge with SQL, Python, statistical modelling, data analytics, and dashboard development.
 
-## Suggested GitHub description
-`Synthetic KYC, AML, EDD, transaction monitoring, SQL, Python and statistical modelling portfolio.`
+The portfolio focuses on applying analytical techniques to AML/KYC operations, customer risk assessment, transaction monitoring, and enhanced due diligence.
 
-## Important professional integrity and safety notes
-- All datasets and case studies in this repository are synthetic and created for demonstration.
-- Synthetic labels do not represent suspicious activity, SAR/STR outcomes, regulatory findings or customer risk determinations.
-- The projects are not claims of investigations or model deployments completed at Axis Bank or Amazon.
-- Employment experience and metrics should remain exactly as supported by the final CV; verify all figures before publishing.
-- Never publish confidential customer information, internal employer data, restricted SOPs, proprietary source code or screenshots from employer systems.
-- A model score or anomaly is a triage signal, not proof of financial crime. Human review, documented rationale and approved governance are essential.
+## Technical Projects
+
+1. **AML & KYC Analytics** – Customer risk segmentation, KYC ageing, and data quality analysis.
+2. **Transaction Monitoring** – Unusual transaction patterns and anomaly detection.
+3. **Statistical Modelling** – Logistic Regression, Random Forest, and Isolation Forest.
+4. **Power BI Dashboard** – Risk indicators, KYC metrics, and transaction monitoring KPIs.
+5. **EDD Case Studies** – Synthetic financial crime investigation scenarios.
+
+## Technical Skills
+
+- SQL (PostgreSQL)
+- Python (Pandas, NumPy, Scikit-learn)
+- Power BI and DAX
+- Excel and data analytics
+- Statistical modelling and anomaly detection
+- AML, KYC, EDD and transaction monitoring
+
+## Repository Structure
+
+- `data/` – Synthetic datasets
+- `sql/` – AML/KYC analytical queries
+- `notebooks/` – Python modelling and analysis
+- `powerbi/` – Dashboard blueprint and DAX measures
+- `case_studies/` – Synthetic case studies
+
+## Disclaimer
+
+All datasets and case studies are synthetic and created exclusively for educational and portfolio demonstration purposes. They do not contain actual customer or employer information. Model results should not be interpreted as production AML detection performance.
